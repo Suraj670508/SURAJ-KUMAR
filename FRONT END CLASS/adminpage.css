@@ -1,0 +1,70 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #5d6d7e;
+    color: #fdfefe;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    height: 100vh;
+}
+
+.admin-container {
+    width: 100%;
+    max-width: 1200px;
+    text-align: center;
+}
+
+.admin-container h1 {
+    font-size: 2.5em;
+    font-weight: 500;
+    margin-bottom: 50px;
+}
+
+.nav-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 30px;
+    justify-content: center;
+}
+
+.nav-card {
+    background-color: #465564;
+    border-radius: 12px;
+    padding: 25px;
+    text-decoration: none;
+    color: #fdfefe;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.nav-card:hover {
+    background-color: #516272;
+    transform: scale(1.05);
+}
+
+.nav-card .icon {
+    width: 70px;
+    height: 70px;
+    background-color: #fdfefe;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.nav-card .icon svg {
+    width: 40px;
+    height: 40px;
+    fill: #465564;
+}
+
+.nav-card span {
+    font-size: 1.2em;
+    font-weight: bold;
+}
